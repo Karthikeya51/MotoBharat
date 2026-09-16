@@ -60,5 +60,4 @@ const RideSchema = new mongoose_1.Schema({
 RideSchema.index({ date: 1 });
 RideSchema.index({ status: 1 });
 RideSchema.index({ chapterCity: 1 });
-RideSchema.index({ slug: 1 });
 exports.Ride = mongoose_1.default.model('Ride', RideSchema);

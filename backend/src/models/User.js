@@ -61,7 +61,6 @@ const UserSchema = new mongoose_1.Schema({
     badges: { type: [String], default: [] },
     joinedYear: { type: Number, default: () => new Date().getFullYear() }
 }, { timestamps: true });
-UserSchema.index({ email: 1 });
 UserSchema.index({ city: 1 });
 UserSchema.index({ role: 1 });
 exports.User = mongoose_1.default.model('User', UserSchema);
