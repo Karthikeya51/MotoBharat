@@ -1,0 +1,38 @@
+:root {
+  /* Core Dark Palette */
+  --mb-bg-main: #0a0d13;
+  --mb-bg-surface: #111620;
+  --mb-bg-card: #151c2a;
+  --mb-bg-card-hover: #1c2436;
+  --mb-bg-input: #151c2a;
+  
+  /* Borders */
+  --mb-border-subtle: #202b3e;
+  --mb-border-active: #ff6a00;
+  --mb-border-muted: rgba(255, 255, 255, 0.08);
+
+  /* Primary Accent: High-energy Biker Orange */
+  --mb-accent: #ff6a00;
+  --mb-accent-hover: #ff7d1a;
+  --mb-accent-subtle: rgba(255, 106, 0, 0.12);
+  --mb-accent-glow: 0 0 24px rgba(255, 106, 0, 0.35);
+
+  /* Secondary Accent: Warm Road Amber */
+  --mb-secondary: #f59e0b;
+  --mb-secondary-subtle: rgba(245, 158, 11, 0.12);
+
+  /* Typography */
+  --mb-text-primary: #f8fafc;
+  --mb-text-secondary: #94a3b8;
+  --mb-text-muted: #64748b;
+
+  /* Shadows */
+  --mb-shadow-card: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+  --mb-shadow-elevated: 0 20px 35px -5px rgba(0, 0, 0, 0.7);
+
+  /* Radius */
+  --mb-radius-sm: 6px;
+  --mb-radius-md: 10px;
+  --mb-radius-lg: 16px;
+  --mb-radius-full: 9999px;
+}

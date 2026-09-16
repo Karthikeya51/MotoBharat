@@ -1,0 +1,336 @@
+@import './variables.css';
+
+/* Global Reset & Body */
+body {
+  background-color: var(--mb-bg-main);
+  color: var(--mb-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--mb-bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: #26334a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--mb-accent);
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.text-accent {
+  color: var(--mb-accent) !important;
+}
+
+.bg-accent {
+  background-color: var(--mb-accent) !important;
+}
+
+.text-muted-custom {
+  color: var(--mb-text-secondary) !important;
+}
+
+.bg-surface {
+  background-color: var(--mb-bg-surface) !important;
+}
+
+.bg-card-custom {
+  background-color: var(--mb-bg-card) !important;
+  border: 1px solid var(--mb-border-subtle) !important;
+}
+
+/* Bootstrap Buttons Customization */
+.btn-primary {
+  background-color: var(--mb-accent);
+  border-color: var(--mb-accent);
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--mb-radius-md);
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: var(--mb-accent-hover) !important;
+  border-color: var(--mb-accent-hover) !important;
+  color: #ffffff !important;
+  box-shadow: var(--mb-accent-glow);
+  transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+  color: var(--mb-accent);
+  border-color: var(--mb-accent);
+  background-color: transparent;
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--mb-radius-md);
+  transition: all 0.25s ease;
+}
+
+.btn-outline-primary:hover, .btn-outline-primary:focus, .btn-outline-primary:active {
+  background-color: var(--mb-accent) !important;
+  border-color: var(--mb-accent) !important;
+  color: #ffffff !important;
+  box-shadow: var(--mb-accent-glow);
+}
+
+.btn-secondary {
+  background-color: #242f44;
+  border-color: #2e3c54;
+  color: var(--mb-text-primary);
+  font-weight: 600;
+  border-radius: var(--mb-radius-md);
+}
+
+.btn-secondary:hover {
+  background-color: #31405b;
+  border-color: #3d4f6e;
+  color: #ffffff;
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #f1f5f9;
+  border-radius: var(--mb-radius-md);
+  font-weight: 500;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+}
+
+/* Cards */
+.card {
+  background-color: var(--mb-bg-card);
+  border: 1px solid var(--mb-border-subtle);
+  border-radius: var(--mb-radius-md);
+  color: var(--mb-text-primary);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 106, 0, 0.4);
+  box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.7);
+}
+
+/* Form Controls */
+.form-control, .form-select {
+  background-color: var(--mb-bg-input);
+  border: 1px solid var(--mb-border-subtle);
+  color: var(--mb-text-primary);
+  border-radius: var(--mb-radius-sm);
+  padding: 0.65rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: var(--mb-bg-card-hover);
+  border-color: var(--mb-accent);
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 106, 0, 0.2);
+}
+
+.form-control::placeholder {
+  color: var(--mb-text-muted);
+}
+
+.form-check-input {
+  background-color: var(--mb-bg-input);
+  border-color: var(--mb-border-subtle);
+}
+
+.form-check-input:checked {
+  background-color: var(--mb-accent);
+  border-color: var(--mb-accent);
+}
+
+/* Badges */
+.badge-ride-type {
+  background-color: rgba(255, 106, 0, 0.15);
+  color: #ff9142;
+  border: 1px solid rgba(255, 106, 0, 0.3);
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--mb-radius-full);
+}
+
+.badge-difficulty-easy {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.badge-difficulty-moderate {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-difficulty-challenging {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.badge-difficulty-endurance {
+  background-color: rgba(168, 85, 247, 0.15);
+  color: #c084fc;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+/* Modals */
+.modal-content {
+  background-color: var(--mb-bg-surface);
+  border: 1px solid var(--mb-border-subtle);
+  border-radius: var(--mb-radius-lg);
+  color: var(--mb-text-primary);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.85);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--mb-border-subtle);
+}
+
+.modal-footer {
+  border-top: 1px solid var(--mb-border-subtle);
+}
+
+.btn-close-white {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Nav tabs */
+.nav-pills .nav-link {
+  color: var(--mb-text-secondary);
+  border-radius: var(--mb-radius-full);
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+  background-color: var(--mb-accent);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(255, 106, 0, 0.3);
+}
+
+/* Tables */
+.table-custom {
+  color: var(--mb-text-primary);
+  border-color: var(--mb-border-subtle);
+}
+
+.table-custom th {
+  background-color: #161e2c;
+  color: var(--mb-text-secondary);
+  font-size: 0.825rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--mb-border-subtle);
+}
+
+.table-custom td {
+  background-color: transparent;
+  color: var(--mb-text-primary);
+  padding: 0.85rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--mb-border-subtle);
+}
+
+.table-custom tr:hover td {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Lightbox */
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(4, 7, 12, 0.94);
+  backdrop-filter: blur(8px);
+  z-index: 1060;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile Bottom Navigation */
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: rgba(17, 22, 32, 0.95);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--mb-border-subtle);
+    z-index: 1030;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 8px;
+  }
+
+  body {
+    padding-bottom: 70px;
+  }
+}
+
+/* Glass effect */
+.glass-panel {
+  background: rgba(21, 28, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Hero Section */
+.hero-gradient-overlay {
+  background: linear-gradient(180deg, rgba(10, 13, 19, 0.45) 0%, rgba(10, 13, 19, 0.85) 75%, var(--mb-bg-main) 100%);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Staggered formation visual */
+.formation-box {
+  border: 1px solid var(--mb-border-subtle);
+  border-radius: var(--mb-radius-md);
+  padding: 1rem;
+  background: var(--mb-bg-card);
+}

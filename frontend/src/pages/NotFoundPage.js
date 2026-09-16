@@ -1,0 +1,6 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Link } from 'react-router-dom';
+import { Bike, Home, Compass } from 'lucide-react';
+export const NotFoundPage = () => {
+    return (_jsxs("div", { className: "container-xl py-5 text-center min-vh-75 d-flex flex-column align-items-center justify-content-center", children: [_jsx("div", { className: "p-4 rounded-circle bg-accent bg-opacity-10 text-accent mb-4 d-inline-flex align-items-center justify-content-center", style: { width: '80px', height: '80px' }, children: _jsx(Bike, { size: 44 }) }), _jsx("h1", { className: "display-4 fw-bolder text-white mb-2 font-monospace", children: "404 \u2014 OFF THE MAP" }), _jsx("p", { className: "lead text-muted-custom small mb-4", style: { maxWidth: '480px' }, children: "It looks like you've taken an uncharted detour. This road doesn't lead to a MotoBharat destination." }), _jsxs("div", { className: "d-flex gap-3", children: [_jsxs(Link, { to: "/", className: "btn btn-primary px-4 d-flex align-items-center gap-2", children: [_jsx(Home, { size: 16 }), _jsx("span", { children: "Return Home" })] }), _jsxs(Link, { to: "/rides", className: "btn btn-secondary px-4 d-flex align-items-center gap-2", children: [_jsx(Compass, { size: 16 }), _jsx("span", { children: "Explore Rides" })] })] })] }));
+};
